@@ -1,3 +1,4 @@
+
 {
   "info": {
     "_postman_id": "52a13521-e247-4c43-8fce-7439b13eb0c9",
@@ -15,7 +16,7 @@
           "bearer": [
             {
               "key": "token",
-              "value":"{{access_token}}",
+              "value": "{{access_token}}",
               "type": "string"
             }
           ]
@@ -30,7 +31,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "\r\n{\r\n  \"email\": \"simran@example.com\",\r\n  \"password\": \"Str0ng!Pass#1\"\r\n}",
+          "raw": "\r\n{\r\n  \"email\": \"simran@example.com\",\r\n  \"password\": \"<YOUR_TEST_PASSWORD>\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -40,68 +41,12 @@
         "url": {
           "raw": "http://127.0.0.1:8000/api/auth/login/",
           "protocol": "http",
-          "host": [
-            "127",
-            "0",
-            "0",
-            "1"
-          ],
+          "host": ["127", "0", "0", "1"],
           "port": "8000",
-          "path": [
-            "api",
-            "auth",
-            "login",
-            ""
-          ]
+          "path": ["api", "auth", "login", ""]
         }
       },
-      "response": [
-        {
-          "name": "New Request",
-          "originalRequest": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
-            "body": {
-              "mode": "raw",
-              "raw": "\r\n{\r\n    \"email\":\"simran2@gmail.com\",\r\n    \"password\":\"1234\",\r\n    \"returnsecureToken\":\"true\"\r\n}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
-            },
-            "url": {
-              "raw": "https://identitytoolkit.googleapis.com/v1/accounts:signUp?key=AIzaSyAf6_usCRSHiwnc5moiAoezjLV0EBZSBac",
-              "protocol": "https",
-              "host": [
-                "identitytoolkit",
-                "googleapis",
-                "com"
-              ],
-              "path": [
-                "v1",
-                "accounts:signUp"
-              ],
-              "query": [
-                {
-                  "key": "key",
-                  "value": "AIzaSyAf6_usCRSHiwnc5moiAoezjLV0EBZSBac"
-                }
-              ]
-            }
-          },
-          "_postman_previewlanguage": null,
-          "header": null,
-          "cookie": [],
-          "body": null
-        }
-      ]
+      "response": []
     },
     {
       "name": "docotor data",
